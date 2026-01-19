@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "906754209075",
+    "project_id": "mad-firebase-hw1",
+    "storage_bucket": "mad-firebase-hw1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906754209075:android:bc79ec6f2d7ef469c23a46",
+        "android_client_info": {
+          "package_name": "com.example.gtk_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCR0XmJSnBRdPTVNSnAzqz_xtjc43xnmOI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
